@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio - Lab 7</title>
+    <link rel="stylesheet" href="css/style.css">
+    <!-- Font Awesome for Profile Card social icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- 1. Side Navigation -->
+    <nav class="side-nav">
+        <a href="#home">Home</a>
+        <a href="#about">Profile</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#skills">Progress</a>
+        <a href="#faq">More Info</a>
+        <a href="#login">Login</a>
+    </nav>
+
+    <!-- Main Page Content -->
+    <div class="main-content">
+
+        <!-- 2. Transparent Image Text -->
+        <section id="home" class="hero-container">
+            <img src="img/hero.png" alt="Homepage Banner">
+            <div class="overlay-text">
+                <h1>Welcome to My Portfolio</h1>
+                <p>Web Design, Development & Interactive Projects</p>
+            </div>
+        </section>
+
+        <!-- 3. Profile Card -->
+        <section id="about" class="card-section">
+            <div class="profile-card">
+                <h2>About Me</h2>
+                <img src="img/profile.JPEG" alt="Profile Photo" class="profile-image">
+                <h3>Haikal Syahman</h3>
+                <p class="title">Software Engineering Student</p>
+                <p class="edu">Faculty of Computer Science and Mathematics</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fas fa-globe"></i></a>
+                </div>
+                <button class="contact-btn">Contact Me</button>
+            </div>
+        </section>
+
+        <!-- 4. Automatic Slideshow -->
+        <section id="gallery" class="box-section">
+            <h2>Project Showcase</h2>
+            <div class="slideshow-container">
+                <div class="slide fade">
+                    <img src="img/project1.JPG" alt="Project 1">
+                </div>
+                <div class="slide fade">
+                    <img src="img/project2.JPG" alt="Project 2">
+                </div>
+                <div class="slide fade">
+                    <img src="img/project3.JPG" alt="Project 3">
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Progress Bar -->
+        <section id="skills" class="box-section">
+            <h2>Project Completion Progress</h2>
+            <div class="progress-container">
+                <div class="progress-bar" id="progress-bar"></div>
+            </div>
+            <button id="increase-progress" class="btn">Increase Progress (+10%)</button>
+        </section>
+
+        <!-- 6. Collapsible Section -->
+        <section id="faq" class="box-section">
+            <h2>Additional Information</h2>
+            <button class="collapsible">Click to Show / Hide Details</button>
+            <div class="collapsible-content">
+                <p>This portfolio combines HTML, CSS, and JavaScript components including a fixed side navigation bar, automatic slideshow, interactive progress bar, and overlay forms.</p>
+            </div>
+        </section>
+
+        <!-- 7. Form on Image -->
+        <section id="login" class="form-bg-container">
+            <img src="img/form-bg.png" alt="Form Background">
+            <div class="form-container">
+                <h2>Member Login</h2>
+                <form action="#" method="post">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" placeholder="Enter Email" required>
+
+                    <label for="password">Password</label>
+                    <input type="password" id="password" placeholder="Enter Password" required>
+
+                    <button type="submit" class="login-btn">Login</button>
+                </form>
+            </div>
+        </section>
+
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
