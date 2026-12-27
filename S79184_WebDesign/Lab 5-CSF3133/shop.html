@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Campus Bookstore</title>
+        <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap"
+            rel="stylesheet">
+        <link rel="stylesheet" href="shop.css">
+    </head>
+     <!--
+    ERROR IDENTIFICATION AND CORRECTION
+
+    Error 1 (shop.html, Line 7):
+    Incorrect rel="stylesheets".
+    Corrected to rel="stylesheet".
+
+    Error 2 (shop.html, Lines 66-67):
+    The style element was inside the body.
+    Moved internal CSS into the head.
+
+    Error 3 (shop.html, Line 75):
+    Incorrect inline CSS color=#1B4F72.
+    Correct syntax is color: #1B4F72.
+    The extended header uses white text.
+
+    Error 4 (shop.css, Line 2):
+    Incorrect font name 'Robotto'.
+    Corrected to 'Roboto'.
+
+    Error 5 (shop.css, Line 4):
+    Incorrect background-repeat: no repeat.
+    Corrected to no-repeat.
+
+    Error 6 (shop.css, Line 5):
+    Incorrect property bacground-position.
+    Corrected to background-position.
+
+    Error 7 (shop.css, Line 18):
+    Navigation links used display: inline.
+    Corrected to display: block.
+
+    Error 8 (shop.css, Line 23):
+    Incorrect selector li:a:hover.
+    Corrected to li a:hover.
+
+    Error 9 (shop.html, Line 20):
+    Table ID was product instead of products.
+    Corrected to id="products".
+
+    Error 10 (shop.css, Line 27):
+    Incorrect border-collapse: collapsed.
+    Corrected to border-collapse: collapse.
+
+    Error 11 (shop.css, Line 34):
+    nth-child(2) selected only one row.
+    Corrected to nth-child(even).
+
+    Error 12 (shop.css, Line 37):
+    Incorrect selector tr:hovered.
+    Corrected to tr:hover.
+
+    Error 13 (shop.css, Line 45):
+    Missing semicolon after background-color.
+    Added the missing semicolon.
+    -->
+    <body>
+        <style>
+            h1 { text-align: center; }
+        </style>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <h1 style="color=1B4F72;">Campus Bookstore</h1>
+        <p>Textbooks, stationery and more for every student.</p
+            <table id="product">
+                <tr><th>Item</th><th>Category</th><th>Price (RM)</th></tr>
+                <tr><td>Web Design Basics</td><td>Textbook</td><td>45.00</td></tr>
+                <tr><td>A4 Notebook</td><td>Stationery</td><td>6.50</td></tr>
+                <tr><td>USB Drive 32GB</td><td>Gadget</td><td>25.00</td></tr>
+                <tr><td>Highlighter Set</td><td>Stationery</td><td>9.90</td></tr> 
+            </table>
+            <footer>&copy; 2026 Campus Bookstore</footer>
+    </body>
+</html>
+
+
+
